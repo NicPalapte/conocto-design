@@ -7,7 +7,7 @@
 - Neuer Baustein: `src/<Name>.tsx` + Export in `src/index.ts` + Fall in `scripts/smoke.mjs` + Eintrag in `claude-skill/conocto-design/SKILL.md`.
 - Vor jedem Commit: `npm run check:tokens` und `npm test`.
 - Hooks in `.claude/settings.json`: `sperrzeit.sh` blockt Git-/GitHub-Schreiben Mo–Fr 06:45–19:00
-  (Berlin), `bot-dateien.sh` blockt `CHANGELOG.md`, `docs/decisions/README.md`, Version und
+  (Berlin), `bot-dateien.sh` blockt `CHANGELOG.md`, `docs/decisions/README.md`, Version, Lockdatei,
   `tokens/tokens.css`, `tokens-bauen.sh` startet nach Änderung an `tokens.json` `npm run tokens`.
   Nicht abschwächen. Prüfen: `bash .claude/hooks/test_hooks.sh`.
 - Neue Entscheidung: Skill `entscheidung-anlegen`.

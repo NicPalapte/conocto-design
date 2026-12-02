@@ -10,8 +10,8 @@
 - Zwei Prüfungen laufen, bevor Claude etwas ausführt (Hooks in `.claude/settings.json`):
   - `sperrzeit.sh`: Mo–Fr 06:45–19:00 (Berlin) kein Commit, Push, Branch, Merge, Tag, kein
     schreibender GitHub-Aufruf. Wochenende frei. Keine Abschaltung.
-  - `bot-dateien.sh`: kein Ändern von `CHANGELOG.md`, `docs/decisions/README.md`, der Version in
-    `package.json` und von `tokens/tokens.css`. Claude bekommt die erlaubte Alternative genannt.
+  - `bot-dateien.sh`: kein Ändern von `CHANGELOG.md`, `docs/decisions/README.md`,
+    `package-lock.json`, `tokens/tokens.css` und der Version in `package.json`. Claude bekommt die erlaubte Alternative genannt.
 - Nur im Designsystem: `tokens-bauen.sh` erzeugt nach jeder Änderung an `tokens/tokens.json`
   sofort `tokens/tokens.css` neu (läuft unter 1 s).
 - Skill `entscheidung-anlegen` legt neue Entscheidungen nach DS-0001 an.
@@ -28,6 +28,7 @@
 
 ## Folgen
 
-- Schreibt Claude per Shell (`sed`, `>`) in geschützte Dateien, greift der Hook nicht; das bleibt
-  Regel in `CLAUDE.md`.
+- Die Hooks sind eine Leitplanke, kein Schloss: Sie prüfen nur den Befehl selbst, nicht was in
+  einem Skript steht, das er startet. Schreibt Claude per Shell (`sed`, `>`) in geschützte
+  Dateien, greift der Hook ebenfalls nicht; das bleibt Regel in `CLAUDE.md`.
 - Hooks prüfen mit `bash .claude/hooks/test_hooks.sh`.
