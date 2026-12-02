@@ -1,4 +1,4 @@
-# NEU – Claude hält Sperrzeit und Bot-Regeln technisch ein
+# DS-0002 – Claude hält Sperrzeit und Bot-Regeln technisch ein
 
 - **Status:** akzeptiert
 - **Datum:** 2026-12-02
