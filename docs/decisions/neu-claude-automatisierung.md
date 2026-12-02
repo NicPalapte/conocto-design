@@ -9,7 +9,8 @@
 
 - Zwei Prüfungen laufen, bevor Claude etwas ausführt (Hooks in `.claude/settings.json`):
   - `sperrzeit.sh`: Mo–Fr 06:45–19:00 (Berlin) kein Commit, Push, Branch, Merge, Tag, kein
-    schreibender GitHub-Aufruf. Wochenende frei. Keine Abschaltung.
+    schreibender GitHub-Aufruf. Wochenende frei. Keine Abschaltung. Ausnahme: Läufe in GitHub
+    Actions (z. B. der Review-Agent in der CI), erkannt an der Runner-Umgebung.
   - `bot-dateien.sh`: kein Ändern von `CHANGELOG.md`, `docs/decisions/README.md`,
     `package-lock.json`, `tokens/tokens.css` und der Version in `package.json`.
     Claude bekommt die erlaubte Alternative genannt.
