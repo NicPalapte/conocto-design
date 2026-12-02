@@ -17,6 +17,7 @@
   - Vor neuer Entscheidung: mit dem Handbuch abgleichen, Ergebnis im PR-Text unter „Handbuch“.
   - Widerspricht eine Entscheidung dem Handbuch: nicht still übernehmen. Im PR-Text unter
     „Handbuch“ benennen, Owner entscheidet; danach Handbuch anpassen oder neue Entscheidung.
+  - Kopie nicht lesbar: keine neue Entscheidung treffen; im PR-Text vermerken, Owner fragen.
 - Entscheidungen nur als `docs/decisions/neu-<titel>.md` mit `# NEU – Titel`; nach außen `DS-NNNN`.
   Verboten: Nummer selbst vergeben, Zeile in `docs/decisions/README.md`, Version in `package.json`,
   `CHANGELOG.md` oder Tag von Hand. Stattdessen `changes/<titel>.md`; Nummer, Version, Changelog
