@@ -6,6 +6,12 @@
 - Akzent heißt `accent*` (nicht `blue*` wie im LV-Viewer).
 - Neuer Baustein: `src/<Name>.tsx` + Export in `src/index.ts` + Fall in `scripts/smoke.mjs` + Eintrag in `claude-skill/conocto-design/SKILL.md`.
 - Vor jedem Commit: `npm run check:tokens` und `npm test`.
+- Hooks in `.claude/settings.json`: `sperrzeit.sh` blockt Git-/GitHub-Schreiben Mo–Fr 06:45–19:00
+  (Berlin), `bot-dateien.sh` blockt `CHANGELOG.md`, `docs/decisions/README.md`, Version und
+  `tokens/tokens.css`, `tokens-bauen.sh` startet nach Änderung an `tokens.json` `npm run tokens`.
+  Nicht abschwächen. Prüfen: `bash .claude/hooks/test_hooks.sh`.
+- Neue Entscheidung: Skill `entscheidung-anlegen`.
+- context7 nur für Bibliotheks-Doku; nie LV-Inhalte oder Projekttexte als Suchbegriff.
 - Strikte TS-Types, kein `any`. Zeilenlänge ≤ 100.
 - Commits: Conventional Commits, Scopes `tokens · components · assets · docs · ci`.
 - Texte für den Owner (README, docs/) in einfachem Deutsch, Ergebnis zuerst; Owner ist kein Software-Experte.
