@@ -23,8 +23,8 @@
 ## Verworfen
 
 - Sperrzeit nur als Text-Regel: Claude kann sie übersehen; die Git-Historie muss sie belegen.
-- Abschalt-Variable („Override“): würde die Sperrzeit aushebeln. Nur `CONOCTO_JETZT` für Tests
-  ersetzt die Uhr.
+- Abschalt-Variable („Override“): würde die Sperrzeit aushebeln. Nur `test_hooks.sh` ersetzt die
+  Uhr (`--testuhr` plus `CONOCTO_JETZT`); eine Variable allein wirkt nicht.
 
 ## Folgen
 
