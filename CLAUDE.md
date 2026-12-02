@@ -9,6 +9,9 @@
 - Strikte TS-Types, kein `any`. Zeilenlänge ≤ 100.
 - Commits: Conventional Commits, Scopes `tokens · components · assets · docs · ci`.
 - Texte für den Owner (README, docs/) in einfachem Deutsch, Ergebnis zuerst; Owner ist kein Software-Experte.
+- Technisches Produkthandbuch (https://claude.ai/artifact/Ub54cG5X78j6rabBzSGnv8) ist führend:
+  neue Entscheidung vorab dagegen prüfen; ändert sie etwas, Handbuch im selben Zug anpassen und
+  Owner informieren.
 - Entscheidungen nur als `docs/decisions/neu-<titel>.md` mit `# NEU – Titel`; nach außen `DS-NNNN`.
   Verboten: Nummer selbst vergeben, Zeile in `docs/decisions/README.md`, Version in `package.json`,
   `CHANGELOG.md` oder Tag von Hand. Stattdessen `changes/<titel>.md`; Nummer, Version, Changelog
